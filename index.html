@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>SimpleFlow - Create Account</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- LEFT SIDE / IMAGE -->
+    <div class="left-panel">
+        <img src="assets/hero.jpg" alt="SimpleFlow banner" />
+
+        <!-- TOP TEXT -->
+        <div class="overlay-group top">
+            <div class="title">Welcome to SimpleFlow</div>
+            <div class="subtitle">Your Gateway to Effortless Management.</div>
+        </div>
+
+        <!-- BOTTOM TEXT -->
+        <div class="overlay-group bottom">
+            <div class="title">Seamless Collaboration</div>
+            <div class="subtitle">
+                Effortlessly work together with your <br> team in real-time.
+            </div>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE / FORM -->
+    <div class="form-wrapper">
+
+        <div class="form-content">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="assets/logo.jpg" alt="SimpleFlow Logo">
+                <span>SimpleFlow</span>
+            </div>
+
+            <!-- TABS -->
+            <div class="tabs">
+                <button class="tab active" data-tab="signup">Sign Up</button>
+                <button class="tab" data-tab="signin">Sign In</button>
+            </div>
+
+            <!-- FORM -->
+            <form id="signupForm">
+
+                <!-- AUTH BOX -->
+                <div class="auth-box">
+
+                    <!-- USERNAME -->
+                    <div class="form-field">
+                        <label>Username</label>
+                        <input type="text" placeholder="Pick a username">
+                        <p class="error-message"></p>
+                    </div>
+
+                    <!-- FULL NAME -->
+                    <div class="form-field">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter your name">
+                        <p class="error-message"></p>
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="form-field">
+                        <label>Email</label>
+                        <input type="email" placeholder="Enter your email">
+                        <p class="error-message"></p>
+                    </div>
+
+                    <!-- PASSWORD -->
+                    <div class="form-field password-field">
+
+                        <div class="password-header">
+                            <label>Password</label>
+                            <a href="#" id="forgotPassword">Forgot Password?</a>
+                        </div>
+
+                        <input type="password" id="password" placeholder="Enter password">
+
+                        <p id="passwordStrength" class="password-strength weak">
+                            Password Strength : Weak
+                        </p>
+    
+                        <ul class="password-rules">
+                            <li id="rule-sequence">Cannot contain your name or email address</li>
+                            <li id="rule-length">At least 8 characters</li>
+                            <li id="rule-number-symbol">Contains a number or symbol</li>
+                        </ul>
+
+                    </div>
+
+                    <!-- SUBMIT -->
+                    <button type="submit">Create Account</button>
+
+                    <!-- SUCCESS -->
+                    <p id="successMessage" class="success hidden">
+                        Account Created Successfully!
+                    </p>
+
+                    <!-- TERMS -->
+                    <p class="terms">
+                        By signing up to create an account I accept Company's <br>
+                        <a href="terms.html">Terms of Use</a> & 
+                        <a href="privacy.html">Privacy Policy</a>
+                    </p>
+
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
